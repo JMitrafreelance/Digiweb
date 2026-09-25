@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://www.example.com/</loc></url>
+<url><loc>https://www.example.com/about.html</loc></url>
+<url><loc>https://www.example.com/blog.html</loc></url>
+<url><loc>https://www.example.com/categories.html</loc></url>
+<url><loc>https://www.example.com/products.html</loc></url>
+<url><loc>https://www.example.com/accessories.html</loc></url>
+<url><loc>https://www.example.com/upcoming.html</loc></url>
+<url><loc>https://www.example.com/contact.html</loc></url>
+<url><loc>https://www.example.com/privacy.html</loc></url>
+<url><loc>https://www.example.com/terms.html</loc></url>
+<url><loc>https://www.example.com/disclaimer.html</loc></url>
+<url><loc>https://www.example.com/affiliate-disclosure.html</loc></url>
+<url><loc>https://www.example.com/product.html?id=aurora-phone-x1</loc></url>
+<url><loc>https://www.example.com/article.html?id=smartphone-buying-guide</loc></url>
+</urlset>
